@@ -11,6 +11,8 @@ Want to do something? Well, do it. Visit [our projects page][New Lemurs Repair P
 
 Watch Mike Lee's [latest talk][Mike Lee: CmdR Conf Talk]
 
+![Mike Lemur](je-reparais-images/mike-lemur-video-screen.png)
+
 
 [New Lemurs Repair Projects Page]: http://le.mu.rs/repairs "New Lemurs Repair Page"
 [Mike Lee: CmdR Conf Talk]: http://cmdrconf.com/portfolio/mike-lee "Mike Lee: CmdR Conf Talk"
